@@ -64,4 +64,3 @@ Use `validate_strategy_output(df)` to ensure contract compliance.
 
 ---
 
-ì
