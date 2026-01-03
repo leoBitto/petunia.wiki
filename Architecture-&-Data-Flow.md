@@ -12,6 +12,23 @@ Petunia follows a **Microservice-like** architecture, containerized with Docker.
 
 ---
 
+## Data Flow Timeline
+
+### 🟢 Daily Routine (Monday - Friday)
+
+* Runs `services/daily_run.py`.
+* Updates OHLC data and Portfolio Valuation (Mark-to-Market).
+* **Shadow Sync:** Executes pending orders from Google Sheets if limits are hit.
+
+### 🔴 Weekly Routine (Weekend)
+
+* Runs `services/weekly_run.py`.
+* **Strategy Engine:** Selects active strategy via Config (Default: RSI).
+* **Risk Manager:** Calculates Position Size (2% Rule) & Stop Loss.
+* **Report:** Pushes new orders to Google Sheets for review.
+
+---
+
 ## Data Flow Pipeline
 
 ### 1. Data Ingestion (ETL)
