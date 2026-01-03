@@ -5,7 +5,7 @@
 
 ### 🧠 Financial Logic
 * **[[Strategy Playbook]]**
-* **[[Risk Management Bible]]**
+* **[[Risk Management]]**
 
 ### 🏗️ Engineering
 * **[[Architecture & Data Flow]]**
