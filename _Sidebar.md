@@ -9,7 +9,7 @@
 
 ### 🏗️ Engineering
 * **[[Architecture & Data Flow]]**
-* **[[Developer Guide]]** *(Nuova proposta, vedi sotto)*
+* **[[Developer Guide]]** 
 
 ---
 
