@@ -20,6 +20,42 @@ We use Docker to ensure consistent environments.
 
 ```
 
+## ⚙️ Project Structure
+
+```text
+petunia/
+├── .github/workflows/        # CI/CD Pipelines (Linting & Testing)
+├── dashboard/                # 📊 User Interface (Streamlit)
+│   ├── home.py               # Dashboard Entry Point
+│   └── components/           # UI Widgets & plotting logic
+├── services/                 # Entry points (executed inside Docker)
+│   ├── daily_run.py          # Daily sync & mark-to-market
+│   ├── weekly_run.py         # Strategy execution & reporting
+│   └── backtest.py           # Historical Simulation Engine
+├── src/                      # Core Logic Library
+│   ├── strategies/           # 🧠 Strategy Package (Factory Pattern)
+│   │   ├── base.py           # Abstract Base Class
+│   │   ├── ema.py            # Trend Following (EMA Crossover)
+│   │   └── rsi.py            # Mean Reversion (RSI)
+│   │   └── __init__.py       # Strategy Factory
+│   ├── database_manager.py   # PostgreSQL Wrapper (psycopg3)
+│   ├── portfolio_manager.py  # In-Memory Portfolio & Trade Logic
+│   ├── risk_manager.py       # Position Sizing & Stop Loss Calculator
+│   └── drive_manager.py      # Google Sheets & Local Auth
+├── tests/                    # 🧪 Test Suite (Pytest)
+│   ├── conftest.py           # Shared Fixtures (Golden Datasets, DB Integration)
+│   ├── strategies/           # Strategy Logic & Contract Tests
+│   └── test_core/            # Core Modules Unit/Integration Tests
+├── config/                   # Configuration
+│   ├── config.py             # Env var loader
+│   └── credentials/          # Service Account JSON (Local volume)
+├── data/                     # Local Persistence
+│   └── db/                   # PostgreSQL Docker Volume (Managed by Docker)
+├── Dockerfile                # App Image Definition
+├── manager.sh                # 🛠️ Unified Management Script
+└── docker-compose.yml        # Full Infrastructure Definition
+
+```
 
 
 ## 🧪 Testing Policy
