@@ -29,6 +29,30 @@ Executes the full Pytest suite inside the container.
 
 ```
 
+## 🎛️ Dynamic Configuration
+
+Petunia v1.3+ allows changing the active trading strategy without restarting containers or modifying code.
+
+1. Navigate to **Control Panel** -> **Strategy Config**.
+2. Select the **Active Strategy** (e.g., EMA or RSI). This setting is persisted in `config/strategies.json`.
+3. Tune the parameters (e.g., RSI Period, EMA Window) using the UI sliders.
+4. Click **Save**. The next `weekly_run` will automatically use these new settings.
+
+---
+
+## 🧪 Backtest Lab
+
+The Backtest Lab allows simulating strategies against historical data.
+
+### Modes
+* **Single Strategy:** Tests a specific strategy with custom parameters override.
+* **Benchmark (Run All):** Executes ALL configured strategies against the same dataset to compare performance.
+
+### How to Run
+1. Go to **Backtest Lab**.
+2. Select Mode and Timeframe (Years).
+3. Click **RUN SIMULATION**.
+4. Analyze results in the **Results Analysis** tab (Equity Curve comparison & ROI metrics).
 ---
 
 ## Troubleshooting
