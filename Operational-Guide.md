@@ -1,4 +1,3 @@
-# Operational Guide
 
 How to manage the Petunia environment day-to-day using the unified `manager.sh` script.
 
