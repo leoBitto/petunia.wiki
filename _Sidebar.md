@@ -1,15 +1,16 @@
 # 🧭 Navigation
 
 * **[[Home]]**
+* **[[Configuration & Parameters]]** 🆕
 * **[[Operational Guide]]**
 
 ### 🧠 Financial Logic
 * **[[Strategy Playbook]]**
-* **[[Risk Management]]**
+* **[[Risk & Fee Management]]**
 
 ### 🏗️ Engineering
 * **[[Architecture & Data Flow]]**
-* **[[Developer Guide]]** 
+* **[[Developer Guide]]**
 
 ---
 
